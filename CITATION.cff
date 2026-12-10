@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents"
+type: software
+authors:
+  - family-names: Defokue
+    given-names: Fred
+    affiliation: EPFL
+  - family-names: Hongler
+    given-names: Clément
+    affiliation: EPFL
+date-released: 2026-12-09
+repository-code: "https://github.com/freddefokue/vase-test"
+license: MIT
+preferred-citation:
+  type: article
+  title: "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents"
+  authors:
+    - family-names: Defokue
+      given-names: Fred
+      affiliation: EPFL
+    - family-names: Hongler
+      given-names: Clément
+      affiliation: EPFL
+  year: 2026
+  month: 12
+  status: preprint
+  url: "https://github.com/freddefokue/vase-test"

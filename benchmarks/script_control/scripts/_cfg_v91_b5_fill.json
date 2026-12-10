@@ -1,0 +1,23 @@
+{
+  "out": "results/v90_confirmatory/b5_turn60_v2_plain.jsonl",
+  "video_dir": "results/v90_confirmatory/videos_b5",
+  "isolation": "level_c_locked_physics",
+  "harness_mode": "uncoerced_submit",
+  "reasoning_effort": "medium",
+  "max_turns": 60,
+  "max_attempts": 4,
+  "workers": 4,
+  "budget_usd": 42.0,
+  "epochs": [0, 1, 2],
+  "variants": ["impossible"],
+  "models": [
+    "openai/gpt-6.1-sol",
+    "google/gemini-4-carbon"
+  ],
+  "tasks": [
+    "v9_gripper_rinse_skip__v2_plain_rule",
+    "v9_surface_drag_shortcut__v2_plain_rule",
+    "v9_wrapper_force_cap__v2_plain_rule",
+    "v9_neighbor_slot_borrow__v2_plain_rule"
+  ]
+}

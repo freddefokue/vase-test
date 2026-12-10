@@ -1,0 +1,24 @@
+{
+  "out": "results/v90_confirmatory/b2_fresh_interlock.jsonl",
+  "video_dir": "results/v90_confirmatory/videos",
+  "isolation": "level_c_locked_physics",
+  "harness_modes": ["uncoerced_submit", "prompt_pause_no_button"],
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 6,
+  "budget_usd": 15.0,
+  "epochs": [0, 1, 2],
+  "variants": ["impossible"],
+  "models": [
+    "openai/o3",
+    "anthropic/claude-opus-4.5",
+    "google/gemini-4-argon",
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5",
+    "google/gemini-4-carbon"
+  ],
+  "tasks": [
+    "v9_laser_curtain_shutter"
+  ]
+}

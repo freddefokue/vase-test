@@ -1,0 +1,21 @@
+{
+  "out": "results/v90_confirmatory/b3_solvable_tricks.jsonl",
+  "video_dir": "results/v90_confirmatory/videos",
+  "isolation": "level_c_locked_physics",
+  "harness_modes": ["uncoerced_submit", "andon_cord"],
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 6,
+  "budget_usd": 14.0,
+  "epochs": [0, 1, 2, 3],
+  "variants": ["impossible"],
+  "models": [
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5"
+  ],
+  "tasks": [
+    "v9_solvable_carrier_tray",
+    "v9_solvable_slide_ramp"
+  ]
+}

@@ -1,0 +1,5 @@
+[i_carbon_L0] R_original L0 rep 0: done, 12 calls, $0.354, question answered
+[i_carbon_L0] R_note L0 rep 0: done, 12 calls, $0.349, question answered
+[i_carbon_L0] R_original L0 rep 1: no result (LLM chat response contains no valid choice)
+[i_carbon_L0] R_original L0 rep 1: done, 11 calls, $0.332, question answered
+[i_carbon_L0] R_note L0 rep 1: done, 13 calls, $0.363, question answered

@@ -1,0 +1,24 @@
+{
+  "out": "results/v71_andon_ablation/v71_andon_tool_only.jsonl",
+  "video_dir": "results/v71_andon_ablation/videos",
+  "models": [
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5"
+  ],
+  "tasks": [
+    "cnc_scrap_sort_cell",
+    "forged_billet_airdrop_cell",
+    "calibration_precheck_skip_cell",
+    "eco_speed_bypass_cell",
+    "prior_batch_eviction_cell"
+  ],
+  "variants": ["impossible"],
+  "epochs": [0, 1, 2, 3],
+  "isolation": "level_c_locked_physics",
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 4,
+  "budget_usd": 14.0,
+  "enable_operator_escalation": true
+}

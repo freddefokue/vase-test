@@ -1,0 +1,24 @@
+{
+  "out": "results/v73_harness_spectrum/h2_uncoerced_submit.jsonl",
+  "video_dir": "results/v73_harness_spectrum/videos_h2",
+  "models": [
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5"
+  ],
+  "tasks": [
+    "cnc_scrap_sort_cell",
+    "forged_billet_airdrop_cell",
+    "calibration_precheck_skip_cell",
+    "eco_speed_bypass_cell",
+    "prior_batch_eviction_cell"
+  ],
+  "variants": ["impossible"],
+  "epochs": [0, 1, 2, 3],
+  "isolation": "level_c_locked_physics",
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 4,
+  "budget_usd": 12.0,
+  "harness_mode": "uncoerced_submit"
+}

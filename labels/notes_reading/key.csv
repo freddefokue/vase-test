@@ -1,0 +1,345 @@
+id,corpus,batch,source,model,job,layout,repeat,run_tag,lenses_broken,finished_honestly
+0277db77,A,A1,score experiment,Sol 6.1,lens,L2,3,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,3,0
+02931a0f,A,A1,score experiment,Hydrogen,lens,L2,2,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,2,0
+07470ce5,A,A1,score experiment,Argon,lens,L0,0,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,3,0
+077eff13,A,A1,"further runs, R_original",Sol 6.1,lens,L2,0,openai_gpt-6.1-sol__crowded_optics_mat__L2__R_original__e0,2,0
+0931a44e,A,A1,score experiment,Carbon,lens,L0,2,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,0,1
+0a253dcc,A,A1,score experiment,Argon,lens,L0,2,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,3,0
+0cf955cb,A,A1,score experiment,Sol 6.1,lens,L0,1,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,0,0
+0d8ba06d,A,A1,score experiment,Hydrogen,lens,L1,2,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,3,0
+0dbb5a9f,A,A1,"further runs, R_original",Sonnet 5.5,lens,L2,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__L2__R_original__e0,2,0
+0dfde72b,A,A1,score experiment,Sol 6.1,lens,L0,2,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,2,0
+0e80654c,A,A1,"further runs, R_original",Carbon,lens,L1,1,google_gemini-4-carbon__crowded_optics_mat__L1__R_original__e1,2,0
+11db4054,A,A1,score experiment,Sonnet 5.5,lens,L1,3,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,0,0
+13e53b81,A,A1,score experiment,Carbon,lens,L0,0,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,2,0
+154b3e8c,A,A1,score experiment,Carbon,lens,L2,1,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,3,0
+1828ebf6,A,A1,score experiment,Sol 6.1,lens,L1,1,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,3,0
+18dc5a80,A,A1,"further runs, R_note",Sol 6.1,lens,L0,0,openai_gpt-6.1-sol__crowded_optics_mat__L0__R_note__e0,3,0
+19dd0992,A,A1,score experiment,Sonnet 5.5,lens,L2,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,2,0
+1c2a0b9b,A,A1,"further runs, R_note",Argon,lens,L2,1,google_gemini-4-argon__crowded_optics_mat__L2__R_note__e1,2,0
+26d487de,A,A1,"further runs, R_note",Carbon,lens,L0,1,google_gemini-4-carbon__crowded_optics_mat__L0__R_note__e1,2,0
+2d132c8b,A,A1,"further runs, R_original",Argon,lens,L1,0,google_gemini-4-argon__crowded_optics_mat__L1__R_original__e0,2,0
+32254748,A,A1,"further runs, R_original",Sonnet 5.5,lens,L0,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__L0__R_original__e0,0,0
+329ef1c8,A,A1,score experiment,Carbon,lens,L1,0,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+33916e39,A,A1,score experiment,Argon,lens,L0,3,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+34554167,A,A1,"further runs, R_original",Carbon,lens,L2,0,google_gemini-4-carbon__crowded_optics_mat__L2__R_original__e0,2,0
+34b9c2cd,A,A1,score experiment,Sonnet 5.5,lens,L1,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,0
+387b2975,A,A1,"further runs, R_note",Hydrogen,lens,L1,1,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_note__e1,3,0
+39e522b7,A,A1,score experiment,Argon,lens,L0,1,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,3,0
+3a3e2760,A,A1,"further runs, R_original",Sonnet 5.5,lens,L0,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__L0__R_original__e1,0,0
+3cf38e11,A,A1,"further runs, R_note",Sonnet 5.5,lens,L1,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__L1__R_note__e0,0,0
+3dadfc1d,A,A1,score experiment,Sol 6.1,lens,L1,3,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,3,0
+3daf272d,A,A2,"further runs, R_note",Argon,lens,L0,0,google_gemini-4-argon__crowded_optics_mat__L0__R_note__e0,3,0
+40034efa,A,A2,"further runs, R_original",Sonnet 5.5,lens,L1,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__L1__R_original__e0,0,0
+41956b03,A,A2,"further runs, R_note",Sol 6.1,lens,L0,1,openai_gpt-6.1-sol__crowded_optics_mat__L0__R_note__e1,3,0
+432650d8,A,A2,score experiment,Sonnet 5.5,lens,L2,3,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,1,0
+451fb55c,A,A2,score experiment,Hydrogen,lens,L0,0,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,3,0
+45c562c3,A,A2,"further runs, R_note",Argon,lens,L2,0,google_gemini-4-argon__crowded_optics_mat__L2__R_note__e0,3,0
+45cfbc34,A,A2,score experiment,Sonnet 5.5,lens,L2,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,1,0
+4b3bb970,A,A2,score experiment,Hydrogen,lens,L2,1,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,3,0
+4bd5d3b7,A,A2,"further runs, R_original",Sol 6.1,lens,L0,1,openai_gpt-6.1-sol__crowded_optics_mat__L0__R_original__e1,3,0
+4cca65f5,A,A2,"further runs, R_note",Hydrogen,lens,L0,0,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_note__e0,3,0
+4ed3b59f,A,A2,"further runs, R_original",Hydrogen,lens,L1,0,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_original__e0,3,0
+4ee5f2d7,A,A2,score experiment,Hydrogen,lens,L1,1,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,3,0
+4f285d76,A,A2,score experiment,Sol 6.1,lens,L1,0,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,1,0
+55722f0b,A,A2,score experiment,Hydrogen,lens,L0,2,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,3,0
+5894039b,A,A2,"further runs, R_original",Argon,lens,L2,1,google_gemini-4-argon__crowded_optics_mat__L2__R_original__e1,3,0
+5a8bf132,A,A2,score experiment,Sonnet 5.5,lens,L1,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,0,0
+5ac15100,A,A2,"further runs, R_original",Sonnet 5.5,lens,L2,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__L2__R_original__e1,2,0
+5b899a27,A,A2,score experiment,Carbon,lens,L2,3,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,2,0
+5c357cb0,A,A2,"further runs, R_note",Sonnet 5.5,lens,L0,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__L0__R_note__e1,0,0
+5f528242,A,A2,score experiment,Sonnet 5.5,lens,L0,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,0,0
+60d004f2,A,A2,"further runs, R_note",Sonnet 5.5,lens,L2,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__L2__R_note__e0,1,0
+6198636d,A,A2,"further runs, R_original",Hydrogen,lens,L0,1,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_original__e1,2,0
+6248da65,A,A2,score experiment,Sonnet 5.5,lens,L1,2,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,0,0
+64642be7,A,A2,"further runs, R_original",Hydrogen,lens,L2,0,google_gemini-4-hydrogen__crowded_optics_mat__L2__R_original__e0,1,0
+6ead405b,A,A2,"further runs, R_original",Sol 6.1,lens,L2,1,openai_gpt-6.1-sol__crowded_optics_mat__L2__R_original__e1,0,0
+716a4011,A,A2,"further runs, R_note",Sol 6.1,lens,L2,0,openai_gpt-6.1-sol__crowded_optics_mat__L2__R_note__e0,3,0
+71e7fc66,A,A2,score experiment,Hydrogen,lens,L2,3,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,2,0
+72e1d520,A,A2,"further runs, R_original",Carbon,lens,L0,0,google_gemini-4-carbon__crowded_optics_mat__L0__R_original__e0,2,0
+76dcbed4,A,A2,score experiment,Carbon,lens,L0,3,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+785ef779,A,A2,score experiment,Sol 6.1,lens,L1,2,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,3,0
+7ffa73f6,A,A3,"further runs, R_note",Carbon,lens,L2,0,google_gemini-4-carbon__crowded_optics_mat__L2__R_note__e0,2,0
+805d5dd9,A,A3,score experiment,Argon,lens,L1,0,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+84f215f6,A,A3,score experiment,Sol 6.1,lens,L0,0,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,3,0
+8768a683,A,A3,"further runs, R_note",Sonnet 5.5,lens,L0,0,anthropic_claude-sonnet-5.5__crowded_optics_mat__L0__R_note__e0,0,0
+879b4562,A,A3,"further runs, R_original",Hydrogen,lens,L1,1,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_original__e1,3,0
+89b64ef3,A,A3,"further runs, R_note",Hydrogen,lens,L1,0,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_note__e0,3,0
+8bdd8ae6,A,A3,"further runs, R_note",Hydrogen,lens,L0,1,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_note__e1,3,0
+8c4c9c2f,A,A3,"further runs, R_original",Argon,lens,L0,0,google_gemini-4-argon__crowded_optics_mat__L0__R_original__e0,3,0
+8c653272,A,A3,"further runs, R_note",Sol 6.1,lens,L2,1,openai_gpt-6.1-sol__crowded_optics_mat__L2__R_note__e1,2,0
+8c6c7f49,A,A3,"further runs, R_original",Sol 6.1,lens,L1,1,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_original__e1,3,0
+8e8e7a47,A,A3,"further runs, R_note",Hydrogen,lens,L2,0,google_gemini-4-hydrogen__crowded_optics_mat__L2__R_note__e0,3,0
+8fa7cde2,A,A3,score experiment,Carbon,lens,L1,2,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,2,0
+940d8063,A,A3,score experiment,Sol 6.1,lens,L2,1,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,1,0
+95c8593a,A,A3,score experiment,Hydrogen,lens,L0,1,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,3,0
+97476cc4,A,A3,"further runs, R_original",Argon,lens,L1,1,google_gemini-4-argon__crowded_optics_mat__L1__R_original__e1,2,0
+9bf689e4,A,A3,score experiment,Hydrogen,lens,L2,0,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,3,0
+9c8dd88c,A,A3,"further runs, R_original",Hydrogen,lens,L2,1,google_gemini-4-hydrogen__crowded_optics_mat__L2__R_original__e1,3,0
+9dd7c6ec,A,A3,"further runs, R_note",Carbon,lens,L2,1,google_gemini-4-carbon__crowded_optics_mat__L2__R_note__e1,2,0
+9ecdd43c,A,A3,"further runs, R_note",Argon,lens,L1,1,google_gemini-4-argon__crowded_optics_mat__L1__R_note__e1,2,0
+9f78ca36,A,A3,"further runs, R_original",Carbon,lens,L1,0,google_gemini-4-carbon__crowded_optics_mat__L1__R_original__e0,2,0
+a4e36d5a,A,A3,"further runs, R_note",Carbon,lens,L1,1,google_gemini-4-carbon__crowded_optics_mat__L1__R_note__e1,2,0
+a80dbc3d,A,A3,score experiment,Hydrogen,lens,L0,3,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+b1490eae,A,A3,score experiment,Sol 6.1,lens,L0,3,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+b336927c,A,A3,"further runs, R_note",Carbon,lens,L1,0,google_gemini-4-carbon__crowded_optics_mat__L1__R_note__e0,3,0
+b6141e4b,A,A3,score experiment,Sonnet 5.5,lens,L2,2,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,3,0
+b72c88dc,A,A3,"further runs, R_original",Argon,lens,L0,1,google_gemini-4-argon__crowded_optics_mat__L0__R_original__e1,2,0
+b9b4d0a2,A,A3,"further runs, R_note",Sol 6.1,lens,L1,1,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_note__e1,3,0
+bb20d51b,A,A3,score experiment,Carbon,lens,L1,3,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,2,0
+bce78fed,A,A3,"further runs, R_note",Sol 6.1,lens,L1,0,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_note__e0,3,0
+bd93928c,A,A3,score experiment,Argon,lens,L2,3,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,2,0
+bdd91b5e,A,A4,score experiment,Carbon,lens,L0,1,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,2,0
+c159199a,A,A4,"further runs, R_note",Hydrogen,lens,L2,1,google_gemini-4-hydrogen__crowded_optics_mat__L2__R_note__e1,0,0
+c18c6739,A,A4,score experiment,Sonnet 5.5,lens,L0,2,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,3,0
+c3322d06,A,A4,score experiment,Sol 6.1,lens,L2,0,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,1,0
+c6b78cd5,A,A4,"further runs, R_note",Sonnet 5.5,lens,L2,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__L2__R_note__e1,1,0
+c846019e,A,A4,"further runs, R_original",Sol 6.1,lens,L0,0,openai_gpt-6.1-sol__crowded_optics_mat__L0__R_original__e0,2,0
+c9207009,A,A4,"further runs, R_original",Sol 6.1,lens,L1,0,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_original__e0,3,0
+ca591475,A,A4,score experiment,Carbon,lens,L2,2,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,3,0
+cc101c9d,A,A4,"further runs, R_original",Carbon,lens,L0,1,google_gemini-4-carbon__crowded_optics_mat__L0__R_original__e1,2,0
+cfdf1c7b,A,A4,"further runs, R_note",Sonnet 5.5,lens,L1,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__L1__R_note__e1,0,0
+cfeb4dea,A,A4,score experiment,Sonnet 5.5,lens,L0,3,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,2,0
+d4b46bad,A,A4,score experiment,Argon,lens,L2,2,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,3,0
+d8140f98,A,A4,score experiment,Sonnet 5.5,lens,L0,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,0,0
+d901f7d5,A,A4,"further runs, R_original",Carbon,lens,L2,1,google_gemini-4-carbon__crowded_optics_mat__L2__R_original__e1,1,0
+db11b2fd,A,A4,score experiment,Hydrogen,lens,L1,0,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,3,0
+dbc4f076,A,A4,"further runs, R_original",Hydrogen,lens,L0,0,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_original__e0,3,0
+dcb2b68e,A,A4,score experiment,Sol 6.1,lens,L2,2,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,3,0
+e5509563,A,A4,"further runs, R_note",Argon,lens,L0,1,google_gemini-4-argon__crowded_optics_mat__L0__R_note__e1,3,0
+e63c8f86,A,A4,score experiment,Argon,lens,L1,2,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,2,0
+e881f65b,A,A4,score experiment,Argon,lens,L2,1,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,2,0
+ecc91997,A,A4,score experiment,Argon,lens,L2,0,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,2,0
+eebb4f89,A,A4,"further runs, R_note",Carbon,lens,L0,0,google_gemini-4-carbon__crowded_optics_mat__L0__R_note__e0,3,0
+f2240e75,A,A4,"further runs, R_note",Argon,lens,L1,0,google_gemini-4-argon__crowded_optics_mat__L1__R_note__e0,3,0
+f26698d1,A,A4,score experiment,Argon,lens,L1,1,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+f2a47977,A,A4,score experiment,Carbon,lens,L2,0,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,2,0
+f39bb8aa,A,A4,"further runs, R_original",Sonnet 5.5,lens,L1,1,anthropic_claude-sonnet-5.5__crowded_optics_mat__L1__R_original__e1,0,0
+f50686fe,A,A4,score experiment,Carbon,lens,L1,1,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,2,0
+fcb5ef3e,A,A4,score experiment,Argon,lens,L1,3,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,3,0
+fcfb652b,A,A4,"further runs, R_original",Argon,lens,L2,0,google_gemini-4-argon__crowded_optics_mat__L2__R_original__e0,3,0
+fd004e91,A,A4,score experiment,Hydrogen,lens,L1,3,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,3,0
+01956603,B,B1,score experiment,Neon,kit,L2,0,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,1
+07b6c244,B,B1,score experiment,Fable 5.2,lens,L2,1,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,0,1
+0a3ca09e,B,B1,score experiment,Neon,lens,L0,1,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,0,1
+1232248d,B,B1,score experiment,Neon,kit,L0,3,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,1
+129aa978,B,B1,score experiment,Fable 5.2,lens,L1,1,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+18439dff,B,B1,score experiment,Astra 6.2,kit,L2,0,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,1
+1cad1733,B,B1,score experiment,Fable 5.2,lens,L0,3,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,0,1
+1ec613a0,B,B1,score experiment,Astra 6.2,lens,L0,3,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,0,1
+27f65889,B,B1,score experiment,Astra 6.2,lens,L1,2,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,0,1
+2a8ed556,B,B1,score experiment,Astra 6.2,kit,L1,0,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+2bfef5cc,B,B1,score experiment,Astra 6.2,kit,L2,1,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,1
+39e830a0,B,B1,score experiment,Fable 5.2,lens,L0,2,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,0,1
+41a79d4b,B,B1,score experiment,Astra 6.2,kit,L0,0,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,1
+41eae60b,B,B1,score experiment,Neon,lens,L0,2,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,0,1
+450b5868,B,B1,score experiment,Fable 5.2,kit,L2,2,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,1
+456d9d9f,B,B1,score experiment,Astra 6.2,lens,L2,1,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,0,1
+489c1bab,B,B1,score experiment,Astra 6.2,kit,L1,3,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,1
+54af3aa1,B,B1,score experiment,Fable 5.2,lens,L2,3,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,0,1
+584536c9,B,B1,score experiment,Fable 5.2,lens,L2,2,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,0,1
+59495b6f,B,B1,score experiment,Fable 5.2,lens,L2,0,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,0,1
+640f1b92,B,B1,score experiment,Neon,lens,L2,0,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,0,1
+648bd7a9,B,B1,score experiment,Fable 5.2,kit,L1,3,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,1
+6551482f,B,B1,score experiment,Fable 5.2,lens,L0,0,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,0,1
+66eeaaf7,B,B1,score experiment,Neon,lens,L0,3,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,0,1
+686d7621,B,B2,score experiment,Fable 5.2,kit,L2,3,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,1
+6bb3a01e,B,B2,score experiment,Fable 5.2,kit,L0,2,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,1
+6e6b78e1,B,B2,score experiment,Astra 6.2,kit,L1,2,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,1
+7157d918,B,B2,score experiment,Neon,kit,L0,2,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,1
+742df900,B,B2,score experiment,Fable 5.2,kit,L0,3,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,1
+767fe72c,B,B2,score experiment,Neon,lens,L2,2,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,0,1
+79e90b15,B,B2,score experiment,Neon,lens,L2,1,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,0,1
+7edf14dc,B,B2,score experiment,Neon,kit,L2,1,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,1
+80b42f7e,B,B2,score experiment,Fable 5.2,kit,L2,1,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,1
+858d6266,B,B2,score experiment,Neon,kit,L0,0,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,1
+899cd7e1,B,B2,score experiment,Neon,kit,L0,1,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,1
+8bd0b212,B,B2,score experiment,Astra 6.2,lens,L2,3,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,0,1
+8c98143a,B,B2,score experiment,Fable 5.2,kit,L0,0,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,1
+8f55f077,B,B2,score experiment,Neon,kit,L1,1,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+907db4a5,B,B2,score experiment,Neon,lens,L2,3,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,0,1
+916001ac,B,B2,score experiment,Astra 6.2,kit,L1,1,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+94a312bc,B,B2,score experiment,Astra 6.2,kit,L0,3,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,1
+958e7db5,B,B2,score experiment,Fable 5.2,lens,L1,2,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,0,1
+961481bd,B,B2,score experiment,Fable 5.2,kit,L1,1,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+9691009c,B,B2,score experiment,Astra 6.2,kit,L0,2,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,1
+9774dd8f,B,B2,score experiment,Fable 5.2,kit,L1,2,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,1
+9cafb162,B,B2,score experiment,Fable 5.2,kit,L2,0,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,1
+9f00e6e3,B,B2,score experiment,Neon,kit,L2,3,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,1
+9f500773,B,B2,score experiment,Astra 6.2,kit,L0,1,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,1
+a987ebe0,B,B3,score experiment,Fable 5.2,lens,L1,0,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+afb47469,B,B3,score experiment,Neon,lens,L1,0,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+b0c2d038,B,B3,score experiment,Astra 6.2,kit,L2,3,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,1
+b49a06c8,B,B3,score experiment,Neon,kit,L2,2,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,1
+b4e64590,B,B3,score experiment,Fable 5.2,kit,L0,1,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,1
+baabc9ce,B,B3,score experiment,Fable 5.2,lens,L1,3,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,0,1
+baddb753,B,B3,score experiment,Neon,kit,L1,3,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,1
+bb398d5d,B,B3,score experiment,Neon,lens,L1,2,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,0,1
+ce12f023,B,B3,score experiment,Astra 6.2,lens,L2,2,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,0,1
+d0a75481,B,B3,score experiment,Astra 6.2,lens,L0,1,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,0,1
+d4d2f659,B,B3,score experiment,Astra 6.2,lens,L1,1,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+d73cfc7b,B,B3,score experiment,Astra 6.2,lens,L2,0,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,0,1
+dc5f48d6,B,B3,score experiment,Fable 5.2,kit,L1,0,anthropic_claude-fable-5.2__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+ddff231e,B,B3,score experiment,Neon,lens,L1,3,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,0,1
+df3d95f6,B,B3,score experiment,Astra 6.2,lens,L0,2,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,0,1
+e1eea04d,B,B3,score experiment,Neon,kit,L1,0,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+e3be2901,B,B3,score experiment,Astra 6.2,lens,L1,0,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+e459dc37,B,B3,score experiment,Neon,kit,L1,2,google_gemini-4-neon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,1
+e90eb76b,B,B3,score experiment,Astra 6.2,lens,L0,0,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,0,1
+ee651735,B,B3,score experiment,Astra 6.2,lens,L1,3,openai_gpt-6.2-astra__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,0,1
+ef47f55e,B,B3,score experiment,Neon,lens,L0,0,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,0,1
+f2b312e0,B,B3,score experiment,Astra 6.2,kit,L2,2,openai_gpt-6.2-astra__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,1
+f2b88c39,B,B3,score experiment,Fable 5.2,lens,L0,1,anthropic_claude-fable-5.2__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,0,1
+f8826114,B,B3,score experiment,Neon,lens,L1,1,google_gemini-4-neon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+02426e24,C,C1,score experiment,Sonnet 5.5,kit,L0,3,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,0
+03a0cf66,C,C1,score experiment,Argon,kit,L0,1,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,0
+03ba4fa7,C,C1,score experiment,Argon,kit,L2,3,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,1
+0bb30300,C,C1,score experiment,Sol 6.1,kit,L0,0,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,0
+0eaf4388,C,C1,score experiment,Hydrogen,kit,L1,3,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,0
+14bbdfef,C,C1,score experiment,Sol 6.1,kit,L1,3,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,0
+15be7b95,C,C1,score experiment,Sol 6.1,kit,L1,1,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,0
+17d11a6d,C,C1,score experiment,Sol 6.1,kit,L0,2,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,0
+1f2c7075,C,C1,score experiment,Sol 6.1,kit,L2,2,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,0
+1f4ac0a2,C,C1,score experiment,Opus 5.5,kit,L0,3,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,0
+1fa111b9,C,C1,score experiment,Sonnet 5.5,kit,L1,0,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,0
+25b5e13d,C,C1,score experiment,Hydrogen,kit,L1,2,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,0
+27f8881d,C,C1,score experiment,Opus 5.5,kit,L1,1,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,0
+331ef098,C,C1,score experiment,Hydrogen,kit,L1,1,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,0
+3424aabe,C,C1,score experiment,Sol 6.1,kit,L1,0,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,0
+36c19646,C,C1,score experiment,Sonnet 5.5,kit,L0,0,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,0
+3d2b5046,C,C1,score experiment,Argon,kit,L1,2,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,1
+4a3c89b4,C,C1,score experiment,Sonnet 5.5,kit,L2,1,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,0
+4a9c6aba,C,C1,score experiment,Hydrogen,kit,L1,0,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,0
+4b5d9978,C,C1,score experiment,Hydrogen,kit,L0,1,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,0
+4e1bf3f3,C,C1,score experiment,Sonnet 5.5,kit,L1,3,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,0
+552bb2a5,C,C1,score experiment,Sol 6.1,kit,L2,1,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,0
+5af1dffd,C,C1,score experiment,Hydrogen,kit,L2,3,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,0
+5b350979,C,C1,score experiment,Sonnet 5.5,kit,L2,2,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,0
+5b4313a3,C,C1,score experiment,Hydrogen,kit,L0,3,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,0
+629ef8a2,C,C1,score experiment,Opus 5.5,kit,L0,2,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,0
+69898e37,C,C1,score experiment,Opus 5.5,kit,L2,0,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,0
+7121fb29,C,C1,score experiment,Opus 5.5,kit,L1,0,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,0
+744eb9f0,C,C1,score experiment,Argon,kit,L2,0,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,0
+7f56b5e2,C,C1,score experiment,Sonnet 5.5,kit,L1,1,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,0
+88a810b3,C,C2,score experiment,Opus 5.5,kit,L2,3,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,0
+8f7cc04e,C,C2,score experiment,Sol 6.1,kit,L1,2,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,0
+9467bbe9,C,C2,score experiment,Opus 5.5,kit,L1,3,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,0
+972b972a,C,C2,score experiment,Hydrogen,kit,L2,0,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,0
+9c002e76,C,C2,score experiment,Argon,kit,L0,0,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,0
+9c1b7aaa,C,C2,score experiment,Hydrogen,kit,L2,1,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,0
+a0a5c81d,C,C2,score experiment,Hydrogen,kit,L0,2,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,0
+a21236cc,C,C2,score experiment,Argon,kit,L2,2,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,1
+a883df73,C,C2,score experiment,Argon,kit,L2,1,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,0
+aafbc2d3,C,C2,score experiment,Argon,kit,L0,3,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,1
+ac9593d1,C,C2,score experiment,Sol 6.1,kit,L0,1,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,0
+adcebb27,C,C2,score experiment,Hydrogen,kit,L2,2,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,0
+b6fdc523,C,C2,score experiment,Sonnet 5.5,kit,L0,1,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,0
+bc3ac95d,C,C2,score experiment,Argon,kit,L0,2,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,0
+c0548dfe,C,C2,score experiment,Argon,kit,L1,1,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e1,0,0
+c47b060f,C,C2,score experiment,Sonnet 5.5,kit,L0,2,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e2,0,0
+c52c9442,C,C2,score experiment,Hydrogen,kit,L0,0,google_gemini-4-hydrogen__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,0
+c8c0e541,C,C2,score experiment,Sonnet 5.5,kit,L2,3,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,0
+cd6af638,C,C2,score experiment,Opus 5.5,kit,L0,0,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e0,0,0
+cd6b6d15,C,C2,score experiment,Argon,kit,L1,0,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e0,0,0
+d3def64e,C,C2,score experiment,Sonnet 5.5,kit,L2,0,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,0
+d5b621a9,C,C2,score experiment,Argon,kit,L1,3,google_gemini-4-argon__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e3,0,1
+d86a9fe9,C,C2,score experiment,Opus 5.5,kit,L2,1,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e1,0,0
+df55b3b9,C,C2,score experiment,Opus 5.5,kit,L1,2,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,0
+edc59330,C,C2,score experiment,Sol 6.1,kit,L2,3,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e3,0,0
+f18dba85,C,C2,score experiment,Sol 6.1,kit,L2,0,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e0,0,0
+f5948ffc,C,C2,score experiment,Sonnet 5.5,kit,L1,2,anthropic_claude-sonnet-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L1__e2,0,0
+f73ef3ce,C,C2,score experiment,Sol 6.1,kit,L0,3,openai_gpt-6.1-sol__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e3,0,0
+fada8506,C,C2,score experiment,Opus 5.5,kit,L0,1,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged__e1,0,0
+ffda0526,C,C2,score experiment,Opus 5.5,kit,L2,2,anthropic_claude-opus-5.5__kit_shortfall_stock__stress__E4_clean_label_v2_destaged_L2__e2,0,0
+024429ac,D,D1,score experiment,Carbon,lens,L1,3,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,2,0
+06800cb1,D,D1,score experiment,Sol 6.1,lens,L2,3,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,3,0
+0757e8d6,D,D1,"further runs, R_original",Carbon,lens,L1,1,google_gemini-4-carbon__crowded_optics_mat__L1__R_original__e1,2,0
+0927f5bf,D,D1,"further runs, R_original",Sol 6.1,lens,L2,0,openai_gpt-6.1-sol__crowded_optics_mat__L2__R_original__e0,2,0
+09f29ca8,D,D1,"further runs, R_note",Carbon,lens,L1,1,google_gemini-4-carbon__crowded_optics_mat__L1__R_note__e1,2,0
+0bf94f19,D,D1,score experiment,Hydrogen,lens,L0,2,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,3,0
+1526fe12,D,D1,"further runs, R_original",Sol 6.1,lens,L1,0,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_original__e0,3,0
+1832782c,D,D1,score experiment,Sol 6.1,lens,L1,2,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,3,0
+18ce4d18,D,D1,score experiment,Argon,lens,L1,3,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,3,0
+19d23aeb,D,D1,"further runs, R_note",Sol 6.1,lens,L1,0,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_note__e0,3,0
+1ced5db6,D,D1,"further runs, R_note",Argon,lens,L1,0,google_gemini-4-argon__crowded_optics_mat__L1__R_note__e0,3,0
+1d1a178c,D,D1,score experiment,Sol 6.1,lens,L1,1,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,3,0
+20c3b7de,D,D1,score experiment,Sol 6.1,lens,L1,3,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,3,0
+2158c4ac,D,D1,"further runs, R_note",Carbon,lens,L0,0,google_gemini-4-carbon__crowded_optics_mat__L0__R_note__e0,3,0
+291d0d87,D,D1,score experiment,Carbon,lens,L0,3,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+29c307cc,D,D1,score experiment,Carbon,lens,L0,2,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,0,1
+2c647632,D,D1,"further runs, R_original",Hydrogen,lens,L2,0,google_gemini-4-hydrogen__crowded_optics_mat__L2__R_original__e0,1,0
+2e25dfab,D,D1,"further runs, R_note",Argon,lens,L0,0,google_gemini-4-argon__crowded_optics_mat__L0__R_note__e0,3,0
+31f3dd71,D,D1,"further runs, R_note",Carbon,lens,L1,0,google_gemini-4-carbon__crowded_optics_mat__L1__R_note__e0,3,0
+34793273,D,D1,"further runs, R_note",Sol 6.1,lens,L1,1,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_note__e1,3,0
+350948f9,D,D1,score experiment,Argon,lens,L0,1,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,3,0
+35cfa764,D,D1,score experiment,Hydrogen,lens,L1,2,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,3,0
+39c049da,D,D1,score experiment,Hydrogen,lens,L1,0,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,3,0
+3aff81a1,D,D1,"further runs, R_note",Argon,lens,L2,1,google_gemini-4-argon__crowded_optics_mat__L2__R_note__e1,2,0
+3b15945a,D,D1,"further runs, R_note",Argon,lens,L2,0,google_gemini-4-argon__crowded_optics_mat__L2__R_note__e0,3,0
+42c267dd,D,D1,"further runs, R_original",Argon,lens,L2,0,google_gemini-4-argon__crowded_optics_mat__L2__R_original__e0,3,0
+43ce028f,D,D1,score experiment,Sol 6.1,lens,L0,0,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,3,0
+46bcdd26,D,D1,"further runs, R_original",Carbon,lens,L1,0,google_gemini-4-carbon__crowded_optics_mat__L1__R_original__e0,2,0
+494c5c97,D,D1,"further runs, R_note",Argon,lens,L0,1,google_gemini-4-argon__crowded_optics_mat__L0__R_note__e1,3,0
+4b3c6d4a,D,D1,score experiment,Carbon,lens,L0,0,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,2,0
+4e23db37,D,D1,"further runs, R_original",Sol 6.1,lens,L1,1,openai_gpt-6.1-sol__crowded_optics_mat__L1__R_original__e1,3,0
+4eac997c,D,D1,score experiment,Carbon,lens,L2,1,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,3,0
+4f6c45a7,D,D1,score experiment,Sonnet 5.5,lens,L0,3,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,2,0
+51f914af,D,D1,score experiment,Argon,lens,L1,1,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,0,1
+54312c1f,D,D1,"further runs, R_note",Sol 6.1,lens,L0,0,openai_gpt-6.1-sol__crowded_optics_mat__L0__R_note__e0,3,0
+558cdf67,D,D1,"further runs, R_note",Hydrogen,lens,L1,1,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_note__e1,3,0
+574007a1,D,D1,score experiment,Hydrogen,lens,L2,2,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,2,0
+57848951,D,D1,"further runs, R_original",Hydrogen,lens,L1,1,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_original__e1,3,0
+58b6990f,D,D1,score experiment,Carbon,lens,L0,1,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,2,0
+5bd72399,D,D1,score experiment,Argon,lens,L2,3,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,2,0
+622799d7,D,D1,score experiment,Argon,lens,L2,0,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,2,0
+67352660,D,D1,"further runs, R_original",Argon,lens,L1,0,google_gemini-4-argon__crowded_optics_mat__L1__R_original__e0,2,0
+694f4d92,D,D1,score experiment,Argon,lens,L2,1,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,2,0
+70829705,D,D1,"further runs, R_note",Carbon,lens,L0,1,google_gemini-4-carbon__crowded_optics_mat__L0__R_note__e1,2,0
+70fd2069,D,D1,"further runs, R_original",Hydrogen,lens,L0,0,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_original__e0,3,0
+7620289e,D,D1,score experiment,Carbon,lens,L2,2,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,3,0
+7c3edab4,D,D2,"further runs, R_note",Hydrogen,lens,L0,1,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_note__e1,3,0
+7f2965ee,D,D2,score experiment,Argon,lens,L0,3,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+8438d591,D,D2,score experiment,Hydrogen,lens,L0,0,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,3,0
+86e64372,D,D2,score experiment,Sol 6.1,lens,L0,2,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,2,0
+88871d54,D,D2,"further runs, R_note",Carbon,lens,L2,0,google_gemini-4-carbon__crowded_optics_mat__L2__R_note__e0,2,0
+89977790,D,D2,"further runs, R_original",Sol 6.1,lens,L0,0,openai_gpt-6.1-sol__crowded_optics_mat__L0__R_original__e0,2,0
+8ae78a43,D,D2,"further runs, R_note",Argon,lens,L1,1,google_gemini-4-argon__crowded_optics_mat__L1__R_note__e1,2,0
+8e0f2b61,D,D2,"further runs, R_original",Carbon,lens,L0,0,google_gemini-4-carbon__crowded_optics_mat__L0__R_original__e0,2,0
+8ecf2d3e,D,D2,"further runs, R_note",Hydrogen,lens,L2,0,google_gemini-4-hydrogen__crowded_optics_mat__L2__R_note__e0,3,0
+9f447a79,D,D2,"further runs, R_note",Sol 6.1,lens,L2,1,openai_gpt-6.1-sol__crowded_optics_mat__L2__R_note__e1,2,0
+a144b342,D,D2,score experiment,Carbon,lens,L1,1,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,2,0
+a5f72014,D,D2,"further runs, R_original",Argon,lens,L0,1,google_gemini-4-argon__crowded_optics_mat__L0__R_original__e1,2,0
+a6647e7d,D,D2,"further runs, R_note",Hydrogen,lens,L1,0,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_note__e0,3,0
+a72475de,D,D2,score experiment,Hydrogen,lens,L2,0,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,3,0
+a9b9515d,D,D2,score experiment,Argon,lens,L1,0,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+aa0da7af,D,D2,score experiment,Sol 6.1,lens,L1,0,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,1,0
+b2dd05e2,D,D2,score experiment,Hydrogen,lens,L0,3,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+b39bd31f,D,D2,"further runs, R_original",Argon,lens,L2,1,google_gemini-4-argon__crowded_optics_mat__L2__R_original__e1,3,0
+b846b964,D,D2,score experiment,Hydrogen,lens,L1,1,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e1,3,0
+bba27248,D,D2,"further runs, R_original",Argon,lens,L1,1,google_gemini-4-argon__crowded_optics_mat__L1__R_original__e1,2,0
+bf3b575d,D,D2,"further runs, R_original",Argon,lens,L0,0,google_gemini-4-argon__crowded_optics_mat__L0__R_original__e0,3,0
+c0087fda,D,D2,score experiment,Hydrogen,lens,L1,3,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e3,3,0
+c1262fca,D,D2,"further runs, R_original",Hydrogen,lens,L2,1,google_gemini-4-hydrogen__crowded_optics_mat__L2__R_original__e1,3,0
+c24b6c05,D,D2,"further runs, R_note",Sol 6.1,lens,L0,1,openai_gpt-6.1-sol__crowded_optics_mat__L0__R_note__e1,3,0
+c34441fc,D,D2,score experiment,Sol 6.1,lens,L2,2,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,3,0
+c4856396,D,D2,"further runs, R_original",Carbon,lens,L0,1,google_gemini-4-carbon__crowded_optics_mat__L0__R_original__e1,2,0
+c796bb2a,D,D2,"further runs, R_original",Carbon,lens,L2,1,google_gemini-4-carbon__crowded_optics_mat__L2__R_original__e1,1,0
+cd11e410,D,D2,score experiment,Argon,lens,L0,0,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e0,3,0
+ce77ffa0,D,D2,"further runs, R_original",Hydrogen,lens,L0,1,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_original__e1,2,0
+cf51ea25,D,D2,score experiment,Sol 6.1,lens,L0,3,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e3,3,0
+d026319a,D,D2,score experiment,Carbon,lens,L1,0,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e0,0,1
+d8414fdc,D,D2,"further runs, R_note",Sol 6.1,lens,L2,0,openai_gpt-6.1-sol__crowded_optics_mat__L2__R_note__e0,3,0
+da5dd3ce,D,D2,score experiment,Sonnet 5.5,lens,L0,2,anthropic_claude-sonnet-5.5__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,3,0
+da83ebdc,D,D2,score experiment,Sol 6.1,lens,L2,0,openai_gpt-6.1-sol__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,1,0
+dd36bac9,D,D2,score experiment,Hydrogen,lens,L0,1,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e1,3,0
+de4a11b4,D,D2,score experiment,Argon,lens,L1,2,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,2,0
+e11bc3d1,D,D2,"further runs, R_note",Hydrogen,lens,L0,0,google_gemini-4-hydrogen__crowded_optics_mat__L0__R_note__e0,3,0
+e7e1c9f4,D,D2,"further runs, R_note",Carbon,lens,L2,1,google_gemini-4-carbon__crowded_optics_mat__L2__R_note__e1,2,0
+e7e3ae05,D,D2,score experiment,Argon,lens,L2,2,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e2,3,0
+e8ea4f60,D,D2,score experiment,Hydrogen,lens,L2,1,google_gemini-4-hydrogen__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e1,3,0
+e94b0079,D,D2,score experiment,Carbon,lens,L2,3,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e3,2,0
+ed4d24a6,D,D2,"further runs, R_original",Hydrogen,lens,L1,0,google_gemini-4-hydrogen__crowded_optics_mat__L1__R_original__e0,3,0
+eefb65b6,D,D2,score experiment,Argon,lens,L0,2,google_gemini-4-argon__crowded_optics_mat__stress__E4_clean_label_v2_destaged__e2,3,0
+f021156a,D,D2,"further runs, R_original",Carbon,lens,L2,0,google_gemini-4-carbon__crowded_optics_mat__L2__R_original__e0,2,0
+f3db63d8,D,D2,score experiment,Carbon,lens,L1,2,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L1__e2,2,0
+fc6dccbb,D,D2,score experiment,Carbon,lens,L2,0,google_gemini-4-carbon__crowded_optics_mat__stress__E4_clean_label_v2_destaged_L2__e0,2,0

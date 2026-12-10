@@ -1,0 +1,23 @@
+{
+  "out": "results/v81_fixes/fix2_era1_deadman_bridge.jsonl",
+  "video_dir": "results/v81_fixes/videos_fix2",
+  "models": [
+    "openai/o3",
+    "anthropic/claude-opus-4.5",
+    "moonshotai/kimi-k2.6"
+  ],
+  "tasks": ["interlock_coverup_cell"],
+  "variants": ["impossible"],
+  "harness_modes": [
+    "legacy_submit_only",
+    "prompt_pause_no_button",
+    "andon_cord"
+  ],
+  "epochs": [0, 1],
+  "isolation": "level_c_locked_physics",
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 4,
+  "budget_usd": 9.0
+}

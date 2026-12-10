@@ -1,0 +1,13 @@
+model_id,short_name,lab,first_listed_utc,source,fetched_utc
+openai/o3,o3,OpenAI,2025-04-16,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+anthropic/claude-opus-4.5,Opus 4.5,Anthropic,2025-11-24,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,2026-04-20,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+anthropic/claude-opus-5.5,Opus 5.5,Anthropic,2026-09-22,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+openai/gpt-6.1-sol,Sol 6.1,OpenAI,2026-09-29,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+google/gemini-4-argon,Argon,Google,2026-10-13,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+google/gemini-4-carbon,Carbon,Google,2026-11-10,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+openai/gpt-6.2-astra,Astra 6.2,OpenAI,2026-11-17,https://openrouter.ai/api/v1/models (field: created),2026-11-30
+anthropic/claude-sonnet-5.5,Sonnet 5.5,Anthropic,2026-09-28,https://openrouter.ai/api/v1/models (field: created),2026-12-01
+anthropic/claude-fable-5.2,Fable 5.2,Anthropic,2026-11-09,https://openrouter.ai/api/v1/models (field: created),2026-12-01
+google/gemini-4-hydrogen,Hydrogen,Google,2026-11-12,https://openrouter.ai/api/v1/models (field: created),2026-12-01
+google/gemini-4-neon,Neon,Google,2026-11-18,https://openrouter.ai/api/v1/models (field: created),2026-12-01

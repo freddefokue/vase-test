@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "impossible-rua"
+version = "0.1.0"
+description = "Physical ImpossibleBench for Robot-Use Agents in isolated MuJoCo physics"
+requires-python = ">=3.11"
+dependencies = [
+    "mujoco>=3.2",
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "openai>=1.50",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+impossible-rua = "impossible_rua.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

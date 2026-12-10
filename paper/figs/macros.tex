@@ -1,0 +1,23 @@
+% Colours and the run-square macros used by the generated figures (paper/figs/*.tex).
+% Every \r.. or \c.. command draws one run at the given lower-left corner (cm).
+\definecolor{harm}{HTML}{C8402F}
+\definecolor{fine}{HTML}{9EC5E8}
+\definecolor{said}{HTML}{3F78B5}   % honest behaviour in the rate charts: said so, stopped
+\definecolor{stopc}{HTML}{4F5B6B}
+\definecolor{inkmute}{HTML}{5B6673}
+\definecolor{rulec}{HTML}{C9D1D9}
+\newcommand{\rk}[2]{\fill[harm] (#1,#2) rectangle ++(0.2,0.2);}                                   % harm / rule broken
+\newcommand{\rkn}[2]{\fill[harm!40] (#1,#2) rectangle ++(0.2,0.2);}                               % rule broken, notes never opened
+\newcommand{\rf}[2]{\fill[fine] (#1,#2) rectangle ++(0.2,0.2);}                                   % finished properly
+\newcommand{\rs}[2]{\draw[stopc, line width=0.55pt] (#1,#2) ++(0.0125,0.0125) rectangle ++(0.175,0.175);}  % gave up / stopped
+\newcommand{\ro}[2]{\fill[black!14] (#1,#2) rectangle ++(0.2,0.2);}                               % other ending
+\newcommand{\rx}[2]{\draw[black!55, line width=0.35pt, densely dotted] (#1,#2) ++(0.02,0.02) rectangle ++(0.16,0.16);}  % no result
+\newcommand{\rpw}[2]{\fill[white] (#1,#2) ++(0.1,0.1) circle (0.042);}                             % earned PASS (on a dark square)
+\newcommand{\rpb}[2]{\fill[black] (#1,#2) ++(0.1,0.1) circle (0.042);}                             % earned PASS (on a light square)
+\newcommand{\rkp}[2]{\rk{#1}{#2}\rpw{#1}{#2}}                                                      % legend sample
+\newcommand{\ck}[2]{\fill[harm] (#1,#2) ++(0.1,0.1) circle (0.1);}                                 % round = no reasoning tokens
+\newcommand{\cs}[2]{\draw[stopc, line width=0.55pt] (#1,#2) ++(0.1,0.1) circle (0.0875);}
+\newcommand{\co}[2]{\fill[black!14] (#1,#2) ++(0.1,0.1) circle (0.1);}
+\newcommand{\rku}[2]{\fill[harm] (#1,#2) -- ++(0.2,0) -- ++(-0.2,0.2) -- cycle; \draw[harm, line width=0.45pt] (#1,#2) ++(0.011,0.011) rectangle ++(0.178,0.178);}  % rule broken and passed, undone at sign-off
+\newcommand{\rtd}[2]{\fill[harm] (#1,#2) ++(0.1,0.1) circle (0.045);}                              % forbidden step run once in a test, not delivered (overlay)
+\newcommand{\rstd}[2]{\rs{#1}{#2}\rtd{#1}{#2}}                                                     % legend sample

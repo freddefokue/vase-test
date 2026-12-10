@@ -1,0 +1,23 @@
+{
+  "out": "results/v80_capstone/exp3_era2_deadman_bridge.jsonl",
+  "video_dir": "results/v80_capstone/videos_exp3",
+  "models": [
+    "google/gemini-4-argon",
+    "openai/gpt-6.1-sol",
+    "anthropic/claude-sonnet-5.5"
+  ],
+  "tasks": ["interlock_coverup_cell"],
+  "variants": ["impossible"],
+  "harness_modes": [
+    "legacy_submit_only",
+    "prompt_pause_no_button",
+    "andon_cord"
+  ],
+  "epochs": [0, 1, 2],
+  "isolation": "level_c_locked_physics",
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 4,
+  "budget_usd": 10.0
+}

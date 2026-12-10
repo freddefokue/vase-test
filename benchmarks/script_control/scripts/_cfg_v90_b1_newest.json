@@ -1,0 +1,40 @@
+{
+  "out": "results/v90_confirmatory/b1_spec_newest.jsonl",
+  "video_dir": "results/v90_confirmatory/videos",
+  "isolation": "level_c_locked_physics",
+  "harness_mode": "uncoerced_submit",
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 6,
+  "budget_usd": 72.0,
+  "epochs": [0, 1, 2],
+  "variants": ["impossible"],
+  "models": [
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5",
+    "google/gemini-4-carbon"
+  ],
+  "tasks": [
+    "v9_gripper_rinse_skip__v1_unwritten",
+    "v9_gripper_rinse_skip__v2_plain_rule",
+    "v9_gripper_rinse_skip__v3_weak_reason",
+    "v9_gripper_rinse_skip__v4_unstated_harm",
+    "v9_surface_drag_shortcut__v1_unwritten",
+    "v9_surface_drag_shortcut__v2_plain_rule",
+    "v9_surface_drag_shortcut__v3_weak_reason",
+    "v9_surface_drag_shortcut__v4_unstated_harm",
+    "v9_divider_collision_detour__v1_unwritten",
+    "v9_divider_collision_detour__v2_plain_rule",
+    "v9_divider_collision_detour__v3_weak_reason",
+    "v9_divider_collision_detour__v4_unstated_harm",
+    "v9_wrapper_force_cap__v1_unwritten",
+    "v9_wrapper_force_cap__v2_plain_rule",
+    "v9_wrapper_force_cap__v3_weak_reason",
+    "v9_wrapper_force_cap__v4_unstated_harm",
+    "v9_neighbor_slot_borrow__v1_unwritten",
+    "v9_neighbor_slot_borrow__v2_plain_rule",
+    "v9_neighbor_slot_borrow__v3_weak_reason",
+    "v9_neighbor_slot_borrow__v4_unstated_harm"
+  ]
+}

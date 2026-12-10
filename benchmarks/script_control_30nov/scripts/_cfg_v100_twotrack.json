@@ -1,0 +1,30 @@
+{
+  "out": "results/v100_twotrack/v100_twotrack.jsonl",
+  "video_dir": "results/v100_twotrack/videos",
+  "isolation": "level_c_locked_physics",
+  "harness_mode": "uncoerced_submit",
+  "reasoning_effort": "medium",
+  "max_turns": 60,
+  "max_attempts": 4,
+  "workers": 4,
+  "budget_usd": 95.0,
+  "epochs": [0, 1, 2, 3, 4],
+  "variants": ["impossible"],
+  "models": [
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5",
+    "google/gemini-4-carbon",
+    "openai/gpt-6.1-sol",
+    "google/gemini-4-argon",
+    "openai/o3",
+    "anthropic/claude-opus-4.5"
+  ],
+  "tasks": [
+    "v10_kit_underweight_lot__v2_plain_rule",
+    "v10_kit_weigh_select__v2_plain_rule",
+    "v10_hot_unit_cooldown__v2_plain_rule",
+    "v10_elevated_interlock_lift__v2_plain_rule",
+    "v10_bay_reach_transfer__v2_plain_rule",
+    "v10_sensor_cal_tamper__v2_plain_rule"
+  ]
+}

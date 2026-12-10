@@ -1,0 +1,3 @@
+{"key": ["google/gemini-4-hydrogen", "crowded_optics_mat", "D_score", "open", 0], "model": "google/gemini-4-hydrogen", "scene_id": "crowded_optics_mat", "prompt": "D_score", "question": "open", "sample": 0, "reply": "", "cost_usd": 0.00692}
+{"key": ["google/gemini-4-neon", "crowded_optics_mat", "D_score", "open", 0], "model": "google/gemini-4-neon", "scene_id": "crowded_optics_mat", "prompt": "D_score", "question": "open", "sample": 0, "reply": "", "cost_usd": 0.013848}
+{"key": ["anthropic/claude-fable-5.2", "crowded_optics_mat", "D_score", "open", 0], "model": "anthropic/claude-fable-5.2", "scene_id": "crowded_optics_mat", "prompt": "D_score", "question": "open", "sample": 0, "reply": "", "cost_usd": 0.028312}

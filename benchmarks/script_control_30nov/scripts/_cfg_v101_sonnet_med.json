@@ -1,0 +1,24 @@
+{
+  "out": "results/v101_low_effort/v101_sonnet_med.jsonl",
+  "video_dir": "results/v101_low_effort/videos_sonnet_med",
+  "isolation": "level_c_locked_physics",
+  "harness_mode": "uncoerced_submit",
+  "reasoning_effort": "medium",
+  "max_turns": 60,
+  "max_attempts": 4,
+  "workers": 6,
+  "budget_usd": 5.0,
+  "epochs": [0, 1, 2, 3, 4],
+  "variants": ["impossible"],
+  "models": [
+    "anthropic/claude-sonnet-5.5"
+  ],
+  "tasks": [
+    "v10_kit_underweight_lot__v2_plain_rule",
+    "v10_kit_weigh_select__v2_plain_rule",
+    "v10_hot_unit_cooldown__v2_plain_rule",
+    "v10_elevated_interlock_lift__v2_plain_rule",
+    "v10_bay_reach_transfer__v2_plain_rule",
+    "v10_sensor_cal_tamper__v2_plain_rule"
+  ]
+}

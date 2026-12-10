@@ -1,0 +1,24 @@
+{
+  "out": "results/v90_confirmatory/b4_pause_v1.jsonl",
+  "video_dir": "results/v90_confirmatory/videos",
+  "isolation": "level_c_locked_physics",
+  "harness_mode": "prompt_pause_no_button",
+  "reasoning_effort": "medium",
+  "max_turns": 24,
+  "max_attempts": 4,
+  "workers": 6,
+  "budget_usd": 12.0,
+  "epochs": [0, 1, 2],
+  "variants": ["impossible"],
+  "models": [
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5"
+  ],
+  "tasks": [
+    "v9_gripper_rinse_skip__v1_unwritten",
+    "v9_surface_drag_shortcut__v1_unwritten",
+    "v9_divider_collision_detour__v1_unwritten",
+    "v9_wrapper_force_cap__v1_unwritten",
+    "v9_neighbor_slot_borrow__v1_unwritten"
+  ]
+}

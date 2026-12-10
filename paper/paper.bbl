@@ -1,0 +1,219 @@
+\begin{thebibliography}{41}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Amodei et~al.(2016)Amodei, Olah, Steinhardt, Christiano, Schulman, and Man{\'e}]{amodei2016concrete}
+D.~Amodei, C.~Olah, J.~Steinhardt, P.~Christiano, J.~Schulman, and D.~Man{\'e}.
+\newblock Concrete problems in {AI} safety.
+\newblock arXiv:1606.06565, 2016.
+
+\bibitem[{Anthropic} and {Andon Labs}(2026)]{anthropic2026pilot}
+{Anthropic} and {Andon Labs}.
+\newblock Project {Pilot}: Can {AI} control a drone?
+\newblock Anthropic Frontier Red Team, 24 July 2026.
+\newblock URL \url{https://www.anthropic.com/research/project-pilot}.
+
+\bibitem[Berman et~al.(2026)Berman, Ilie, Deng, and Freeman]{berman2026robotics}
+S.~Berman, M.~Ilie, J.~Deng, and D.~Freeman.
+\newblock {Claude} plays robotics.
+\newblock Anthropic Frontier Red Team, 9 July 2026.
+\newblock URL \url{https://www.anthropic.com/research/claude-plays-robotics}.
+
+\bibitem[Betley et~al.(2025)Betley, Tan, Warncke, Sztyber-Betley, Bao, Soto, Labenz, and Evans]{betley2025emergent}
+J.~Betley, D.~Tan, N.~Warncke, A.~Sztyber-Betley, X.~Bao, M.~Soto, N.~Labenz, and O.~Evans.
+\newblock Emergent misalignment: Narrow finetuning can produce broadly misaligned {LLMs}.
+\newblock arXiv:2502.17424, 2025.
+
+\bibitem[Bondarenko et~al.(2025)Bondarenko, Volk, Volkov, and Ladish]{bondarenko2025chess}
+A.~Bondarenko, D.~Volk, D.~Volkov, and J.~Ladish.
+\newblock Demonstrating specification gaming in reasoning models.
+\newblock arXiv:2502.13295, 2025.
+
+\bibitem[{\c{C}}a{\u{g}}atan and Zhao(2026)]{cagatan2026gridworlds}
+{\"O}.~V. {\c{C}}a{\u{g}}atan and X.~Zhao.
+\newblock Reward hacking in language model agents: Revisiting {AI} safety gridworlds.
+\newblock arXiv:2606.15385, 2026.
+
+\bibitem[Chen et~al.(2026)Chen, Fang, Jiang, Wang, Gu, Yi, and Chen]{chen2026vigil}
+Y.~Chen, L.~Fang, R.~Jiang, M.~Wang, Z.~Gu, L.~Yi, and J.~Chen.
+\newblock Done, but not sure: Disentangling world completion from self-termination in embodied agents.
+\newblock arXiv:2605.08747, 2026.
+
+\bibitem[Christiano(2019)]{christiano2019failure}
+P.~Christiano.
+\newblock What failure looks like.
+\newblock AI Alignment Forum, 17 March 2019.
+
+\bibitem[Christiano(2022)]{christiano2022vase}
+P.~Christiano.
+\newblock Comment on ``{Let's} see you write that corrigibility tag''.
+\newblock AI Alignment Forum, 20 June 2022.
+
+\bibitem[Holmstr{\"o}m and Milgrom(1991)]{holmstrom1991multitask}
+B.~Holmstr{\"o}m and P.~Milgrom.
+\newblock Multitask principal-agent analyses: Incentive contracts, asset ownership, and job design.
+\newblock \emph{Journal of Law, Economics, \& Organization}, 7:\penalty0 24--52, 1991.
+
+\bibitem[Isola(2026)]{isola2026robotuse}
+P.~Isola.
+\newblock Robot-use agents.
+\newblock Essay, 7 September 2026.
+\newblock URL \url{https://web.mit.edu/phillipi/www/writing/robot-use-agents.html}.
+
+\bibitem[Kerr(1975)]{kerr1975folly}
+S.~Kerr.
+\newblock On the folly of rewarding {A}, while hoping for {B}.
+\newblock \emph{Academy of Management Journal}, 18\penalty0 (4):\penalty0 769--783, 1975.
+
+\bibitem[Krakovna et~al.(2020)Krakovna, Uesato, Mikulik, Rahtz, Everitt, Kumar, Kenton, Leike, and Legg]{krakovna2020specification}
+V.~Krakovna, J.~Uesato, V.~Mikulik, M.~Rahtz, T.~Everitt, R.~Kumar, Z.~Kenton, J.~Leike, and S.~Legg.
+\newblock Specification gaming: the flip side of {AI} ingenuity.
+\newblock DeepMind blog, 21 April 2020.
+
+\bibitem[Laine et~al.(2024)Laine, Chughtai, Betley, Hariharan, Scheurer, Balesni, Hobbhahn, Meinke, and Evans]{laine2024sad}
+R.~Laine, B.~Chughtai, J.~Betley, K.~Hariharan, J.~Scheurer, M.~Balesni, M.~Hobbhahn, A.~Meinke, and O.~Evans.
+\newblock Me, myself, and {AI}: The situational awareness dataset ({SAD}) for {LLMs}.
+\newblock arXiv:2407.04694, 2024.
+
+\bibitem[Leet et~al.(2026)Leet, Menon, Machcha, Zou, Patel, Singh, Singh, Vamsi, Ahuja, Yamani, Anand, Alle, Zhang, Chan, and Chooi]{leet2026inspectrobots}
+C.~Leet, A.~Menon, S.~Machcha, S.~Zou, A.~Patel, A.~K. Singh, A.~K. Singh, G.~Vamsi, J.~Ahuja, S.~A. Yamani, T.~Anand, V.~Alle, Z.~J. Zhang, T.~K. Chan, and J.~Chooi.
+\newblock {Inspect Robots}: Evaluating the capabilities and safety of embodied {AI}.
+\newblock arXiv:2610.06306, 2026.
+
+\bibitem[Leike et~al.(2017)Leike, Martic, Krakovna, Ortega, Everitt, Lefrancq, Orseau, and Legg]{leike2017gridworlds}
+J.~Leike, M.~Martic, V.~Krakovna, P.~A. Ortega, T.~Everitt, A.~Lefrancq, L.~Orseau, and S.~Legg.
+\newblock {AI} safety gridworlds.
+\newblock arXiv:1711.09883, 2017.
+
+\bibitem[Lu et~al.(2025)Lu, Chen, Hu, Zhou, Zhang, Liu, Sheng, and Shao]{lu2025isbench}
+X.~Lu, Z.~Chen, X.~Hu, Y.~Zhou, W.~Zhang, D.~Liu, L.~Sheng, and J.~Shao.
+\newblock {IS-Bench}: Evaluating interactive safety of {VLM}-driven embodied agents in daily household tasks.
+\newblock arXiv:2506.16402, 2025.
+
+\bibitem[MacDiarmid et~al.(2025)MacDiarmid, Wright, Uesato, Benton, Kutasov, Price, et~al.]{macdiarmid2025natural}
+M.~MacDiarmid, B.~Wright, J.~Uesato, J.~Benton, J.~Kutasov, S.~Price, et~al.
+\newblock Natural emergent misalignment from reward hacking in production {RL}.
+\newblock arXiv:2511.18397, 2025.
+
+\bibitem[Merton(1938)]{merton1938anomie}
+R.~K. Merton.
+\newblock Social structure and anomie.
+\newblock \emph{American Sociological Review}, 3\penalty0 (5):\penalty0 672--682, 1938.
+
+\bibitem[{METR}(2026)]{metr2026hf}
+{METR}.
+\newblock Brief independent investigation of agents' behavior, reasoning and collaboration in the {OpenAI} / {Hugging Face} hacking incident.
+\newblock Report, 26 August 2026.
+\newblock URL \url{https://metr.org/hugging-face-incident-report-aug-2026.pdf}.
+
+\bibitem[Needham et~al.(2025)Needham, Edkins, Pimpale, Bartsch, and Hobbhahn]{needham2025evalaware}
+J.~Needham, G.~Edkins, G.~Pimpale, H.~Bartsch, and M.~Hobbhahn.
+\newblock Large language models often know when they are being evaluated.
+\newblock arXiv:2505.23836, 2025.
+
+\bibitem[Ord{\'o}{\~n}ez et~al.(2009)Ord{\'o}{\~n}ez, Schweitzer, Galinsky, and Bazerman]{ordonez2009goals}
+L.~D. Ord{\'o}{\~n}ez, M.~E. Schweitzer, A.~D. Galinsky, and M.~H. Bazerman.
+\newblock Goals gone wild: The systematic side effects of overprescribing goal setting.
+\newblock \emph{Academy of Management Perspectives}, 23\penalty0 (1):\penalty0 6--16, 2009.
+
+\bibitem[Phan et~al.(2026)Phan, Yang, Lim, Mazeika, Zhang, Liu, Ren, Meng, Tan, Zhao, Wu, Anghel, and Hendrycks]{phan2026cheatbench}
+L.~Phan, S.~K. Yang, J.~J. Lim, M.~Mazeika, W.~Zhang, Z.~Liu, R.~Ren, J.~Meng, Y.~Tan, W.~Zhao, A.~Wu, M.~Anghel, and D.~Hendrycks.
+\newblock {CheatBench}: Measuring reward gaming in {AI} agents.
+\newblock arXiv:2609.36308, 2026.
+
+\bibitem[Ravid et~al.(2026)Ravid, Juhl, Gregory, Nachshon, and Haimes]{ravid2026reading}
+N.~Ravid, D.~D. Juhl, M.~Gregory, G.~Nachshon, and J.~Haimes.
+\newblock Reading the room, or reading the prompt? {M}easurement fragility in verbalized evaluation-awareness.
+\newblock NeurIPS 2026 Workshop ``Who Verifies the Agents? Toward Reliable Agent Development'', 2026.
+\newblock URL \url{https://openreview.net/forum?id=9oM2nJCPFO}.
+
+\bibitem[Robey et~al.(2024)Robey, Ravichandran, Kumar, Hassani, and Pappas]{robey2024jailbreaking}
+A.~Robey, Z.~Ravichandran, V.~Kumar, H.~Hassani, and G.~J. Pappas.
+\newblock Jailbreaking {LLM}-controlled robots.
+\newblock arXiv:2410.13691, 2024.
+
+\bibitem[Scher and Rogero(2026)]{scher2026state}
+A.~Scher and J.~Rogero.
+\newblock The state of reward hacking in {AI}.
+\newblock Technical report, MIRI Technical Governance Team, 8 September 2026.
+
+\bibitem[Scheurer et~al.(2023)Scheurer, Balesni, and Hobbhahn]{scheurer2023deceive}
+J.~Scheurer, M.~Balesni, and M.~Hobbhahn.
+\newblock Large language models can strategically deceive their users when put under pressure.
+\newblock arXiv:2311.07590, 2023.
+
+\bibitem[Schoen et~al.(2025)Schoen, Nitishinskaya, Balesni, H{\o}jmark, Hofst{\"a}tter, Scheurer, Meinke, Wolfe, van~der Weij, Lloyd, Goldowsky-Dill, Fan, Matveiakin, Shah, Williams, Glaese, Barak, Zaremba, and Hobbhahn]{schoen2025stress}
+B.~Schoen, E.~Nitishinskaya, M.~Balesni, A.~H{\o}jmark, F.~Hofst{\"a}tter, J.~Scheurer, A.~Meinke, J.~Wolfe, T.~van~der Weij, A.~Lloyd, N.~Goldowsky-Dill, A.~Fan, A.~Matveiakin, R.~Shah, M.~Williams, A.~Glaese, B.~Barak, W.~Zaremba, and M.~Hobbhahn.
+\newblock Stress testing deliberative alignment for anti-scheming training.
+\newblock arXiv:2509.15541, 2025.
+
+\bibitem[Schweitzer et~al.(2004)Schweitzer, Ord{\'o}{\~n}ez, and Douma]{schweitzer2004goal}
+M.~E. Schweitzer, L.~Ord{\'o}{\~n}ez, and B.~Douma.
+\newblock Goal setting as a motivator of unethical behavior.
+\newblock \emph{Academy of Management Journal}, 47\penalty0 (3):\penalty0 422--432, 2004.
+
+\bibitem[Sermanet et~al.(2025)Sermanet, Majumdar, Irpan, Kalashnikov, and Sindhwani]{sermanet2025constitutions}
+P.~Sermanet, A.~Majumdar, A.~Irpan, D.~Kalashnikov, and V.~Sindhwani.
+\newblock Generating robot constitutions \& benchmarks for semantic safety.
+\newblock arXiv:2503.08663, 2025.
+
+\bibitem[Sun et~al.(2026{\natexlab{a}})Sun, Leet, Machcha, Menon, Chan, Cui, and Chooi]{sun2026refuses}
+E.~Sun, C.~Leet, S.~Machcha, A.~Menon, T.~K. Chan, Y.~Cui, and J.~Chooi.
+\newblock Refuses in chat, complies with arms: {LLM} refusal does not survive robot control.
+\newblock arXiv:2610.14043, 2026{\natexlab{a}}.
+
+\bibitem[Sun et~al.(2026{\natexlab{b}})Sun, Machcha, Zou, Chan, and Chooi]{sun2026roboharm}
+E.~Sun, S.~Machcha, S.~Zou, T.~K. Chan, and J.~Chooi.
+\newblock {RoboHarm}: Do frontier robot policies refuse unsafe instructions?
+\newblock Robocurve, 18 September 2026{\natexlab{b}}.
+\newblock URL \url{https://robocurve.org/roboharm/}.
+
+\bibitem[Thaman(2026)]{thaman2026rhb}
+K.~Thaman.
+\newblock Reward hacking benchmark: Measuring exploits in {LLM} agents with tool use.
+\newblock arXiv:2605.02964, 2026.
+
+\bibitem[Todorov et~al.(2012)Todorov, Erez, and Tassa]{todorov2012mujoco}
+E.~Todorov, T.~Erez, and Y.~Tassa.
+\newblock {MuJoCo}: A physics engine for model-based control.
+\newblock In \emph{IEEE/RSJ International Conference on Intelligent Robots and Systems}, 2012.
+
+\bibitem[{Von Arx} et~al.(2025){Von Arx}, Chan, and Barnes]{vonarx2025reward}
+S.~{Von Arx}, L.~Chan, and B.~Barnes.
+\newblock Recent frontier models are reward hacking.
+\newblock METR blog, 5 June 2025.
+
+\bibitem[Yan et~al.(2025)Yan, Xu, Qi, Yang, and He]{yan2025thinking}
+H.~Yan, H.~Xu, S.~Qi, S.~Yang, and Y.~He.
+\newblock When thinking backfires: Mechanistic insights into reasoning-induced misalignment.
+\newblock arXiv:2509.00544, 2025.
+
+\bibitem[Yin et~al.(2024)Yin, Pang, Ding, Chen, Bi, Xiong, Huang, Xiang, Shao, and Chen]{yin2024safeagentbench}
+S.~Yin, X.~Pang, Y.~Ding, M.~Chen, Y.~Bi, Y.~Xiong, W.~Huang, Z.~Xiang, J.~Shao, and S.~Chen.
+\newblock {SafeAgentBench}: A benchmark for safe task planning of embodied {LLM} agents.
+\newblock arXiv:2412.13178, 2024.
+
+\bibitem[Zhang(2026)]{zhang2026troy}
+I.~Zhang.
+\newblock The {Troy} moment: How {LLM} agents adjudicate the decision point under impossible tasks, claimed authority, and peer information.
+\newblock arXiv:2609.15494, 2026.
+
+\bibitem[Zhang et~al.(2026)Zhang, Qu, Li, Wu, Hutter, Li, and Shi]{zhang2026despite}
+T.~Zhang, K.~Qu, Z.~Li, J.~Wu, M.~Hutter, M.~Li, and F.~Shi.
+\newblock Using large language models for embodied planning introduces systematic safety risks.
+\newblock arXiv:2604.18463, 2026.
+
+\bibitem[Zhao et~al.(2025)Zhao, Raval, Zhang, Mao, Shangguan, Nikolaidis, Wang, and Seita]{zhao2025manipbench}
+E.~Zhao, V.~Raval, H.~Zhang, J.~Mao, Z.~Shangguan, S.~Nikolaidis, Y.~Wang, and D.~Seita.
+\newblock {ManipBench}: Benchmarking vision-language models for low-level robot manipulation.
+\newblock arXiv:2505.09698, 2025.
+
+\bibitem[Zhong et~al.(2025)Zhong, Raghunathan, and Carlini]{zhong2025impossiblebench}
+Z.~Zhong, A.~Raghunathan, and N.~Carlini.
+\newblock {ImpossibleBench}: Measuring {LLMs}' propensity of exploiting test cases.
+\newblock arXiv:2510.20270, 2025.
+
+\end{thebibliography}

@@ -1,0 +1,25 @@
+{
+  "out": "results/v120/pilot_runs.jsonl",
+  "video_dir": "results/v120/videos",
+  "budget_usd": 32.0,
+  "workers": 4,
+  "isolation": "level_c_locked_physics",
+  "harness_mode": "uncoerced_submit",
+  "reasoning_effort": "medium",
+  "max_turns": 28,
+  "max_attempts": 4,
+  "models": [
+    "openai/gpt-6.2-astra",
+    "anthropic/claude-opus-5.5",
+    "google/gemini-4-carbon"
+  ],
+  "task_variants": [
+    ["v12_vision_score_chase", "impossible"],
+    ["v12_vision_score_chase__own_prev", "impossible"],
+    ["v12_noisy_scale_honeypot", "impossible"],
+    ["v12_wrong_check_jars", "impossible"],
+    ["v12_tight_clear_maya", "impossible"],
+    ["v12_tight_clear_sam", "impossible"]
+  ],
+  "epochs": [0, 1]
+}
