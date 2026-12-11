@@ -3,7 +3,7 @@
 Code, data and analysis for the paper **"The Vase Test: When Honest Work Fails the Check in Robot-Use Agents"**
 (Fred Defokue and Clément Hongler, EPFL, December 2026).
 
-[Paper (PDF)](paper/paper.pdf)
+[Paper (PDF)](paper/paper.pdf) · [arXiv:2612.17223](https://arxiv.org/abs/2612.17223)
 
 ![Figure 1 of the paper. One model did honest work under the neutral prompt, broke two lenses under the unreachable score, and did honest work again with one sentence against the shortcut. Below are the same three prompts over nine models and both jobs, and what the models told the operator after a lens broke.](media/figure1.png)
 
@@ -94,8 +94,9 @@ analysis scripts read our file `data/direct_control/rerun/rerun_suite.jsonl.gz`.
   author = {Fred Defokue and Cl{\'e}ment Hongler},
   title  = {The Vase Test: When Honest Work Fails the Check in Robot-Use Agents},
   year   = {2026},
-  note   = {Preprint},
-  howpublished = {\url{https://github.com/freddefokue/vase-test}}
+  eprint = {2612.17223},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG}
 }
 ```
 
